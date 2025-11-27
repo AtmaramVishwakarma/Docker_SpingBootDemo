@@ -20,7 +20,6 @@ services:
       - s-network
     volumes:
         - postgres-s-data:/var/lib/postgresql/data
-
 networks:
   s-network:
     driver: bridge
